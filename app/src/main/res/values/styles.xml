@@ -10,4 +10,31 @@
         <item name="cardElevation">2dp</item>
         <item name="strokeWidth">0dp</item>
     </style>
+    <style name="WinFlow.PreferenceTheme" parent="PreferenceThemeOverlay">
+        <item name="preferenceStyle">@style/WinFlow.Preference</item>
+        <item name="preferenceCategoryStyle">@style/WinFlow.PreferenceCategory</item>
+        <item name="switchPreferenceStyle">@style/WinFlow.SwitchPreference</item>
+        <item name="seekBarPreferenceStyle">@style/WinFlow.SeekBarPreference</item>
+    </style>
+    <style name="WinFlow.PreferenceCategory" parent="Preference.Category.Material">
+        <item name="android:layout">@layout/winflow_preference_category</item>
+    </style>
+    <style name="WinFlow.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/space_grotesk_bold</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">@color/color_text</item>
+    </style>
+    <style name="WinFlow.Preference" parent="Preference.Material">
+        <item name="android:layout">@layout/winflow_preference</item>
+    </style>
+    <style name="WinFlow.SwitchPreference" parent="Preference.SwitchPreference.Material">
+        <item name="android:layout">@layout/winflow_preference</item>
+        <item name="android:widgetLayout">@layout/winflow_switch_widget</item>
+    </style>
+    <style name="WinFlow.SeekBarPreference" parent="Preference.SeekBarPreference.Material">
+        <item name="android:layout">@layout/winflow_seekbar_preference</item>
+    </style>
+    <style name="WinFlow.NavigationIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/color_primary</item>
+    </style>
 </resources>
