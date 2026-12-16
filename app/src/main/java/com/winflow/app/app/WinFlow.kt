@@ -8,7 +8,6 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.os.IBinder
 import androidx.lifecycle.*
-import com.google.android.material.color.DynamicColors
 import com.winflow.app.BuildConfig
 import com.winflow.app.IControlService
 import com.winflow.app.service.ControlService
@@ -100,7 +99,6 @@ class WinFlow : Application() {
 
         val settings = getSharedPreferences(APP_SETTINGS_NAME, Context.MODE_PRIVATE)
         applyTheme(settings.getString("appearance", "system"))
-        DynamicColors.applyToActivitiesIfAvailable(this)
 
         Shizuku.addBinderReceivedListenerSticky(binderReceivedListener)
         Shizuku.addRequestPermissionResultListener(onRequestPermissionResultListener)
