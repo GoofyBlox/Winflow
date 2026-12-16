@@ -3,6 +3,8 @@ package com.winflow.app.ui.main
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.WindowCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.navigation.findNavController
 import androidx.navigation.ui.AppBarConfiguration
 import androidx.navigation.ui.navigateUp
@@ -27,6 +29,11 @@ class MainActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         setSupportActionBar(binding.toolbar)
+        ViewCompat.setOnApplyWindowInsetsListener(binding.navContainer) { view, insets ->
+            val bottom = insets.getInsets(WindowInsetsCompat.Type.systemBars()).bottom
+            view.setPadding(view.paddingLeft, view.paddingTop, view.paddingRight, bottom)
+            insets
+        }
 
         binding.viewPager.apply {
             adapter = object : FragmentStateAdapter(this@MainActivity) {
@@ -45,6 +52,7 @@ class MainActivity : AppCompatActivity() {
                 override fun onPageSelected(position: Int) {
                     super.onPageSelected(position)
                     binding.navView.menu.getItem(position).isChecked = true
+                    supportActionBar?.title = getString(if (position == 0) R.string.app_name else R.string.settings)
                 }
             })
             isUserInputEnabled = false

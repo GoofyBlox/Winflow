@@ -25,6 +25,8 @@ import com.winflow.app.databinding.FragmentHomeBinding
 import com.winflow.app.hook.utils.HookTest
 import com.winflow.app.service.KeepAliveService
 import com.winflow.app.ui.guide.GuideActivity
+import com.winflow.app.ui.floating.FloatingActivity
+import com.winflow.app.ui.recent.RecentActivity
 import com.winflow.app.utils.PermissionUtils
 import rikka.sui.Sui
 
@@ -71,6 +73,8 @@ class HomeFragment : Fragment(), View.OnClickListener {
             checkAccessibilityPermission()
         }
 
+        binding.homeOpenApp.setOnClickListener { startActivity(Intent(requireContext(), FloatingActivity::class.java)) }
+        binding.homeRecent.setOnClickListener { startActivity(Intent(requireContext(), RecentActivity::class.java)) }
         binding.materialCardViewXposedInfo.setOnClickListener(this)
         binding.materialCardViewShizukuInfo.setOnClickListener(this)
         binding.materialCardViewAccessibilityInfo.setOnClickListener(this)

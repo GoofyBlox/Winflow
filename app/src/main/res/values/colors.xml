@@ -12,10 +12,10 @@
 
     <color name="color_primary_light">@color/google_blue_600</color>
     <color name="color_primary_dark">@color/google_blue_300</color>
-    <color name="color_primary">@color/color_primary_light</color>
+    <color name="color_primary">#2563EB</color>
 
-    <color name="color_surface">#FFF6F8FC</color>
-    <color name="color_text">#FF0F1218</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_text">#0B1E3F</color>
 
     <color name="warn_color">#FFC2410C</color>
     <color name="success_color">#FF059669</color>
@@ -28,4 +28,10 @@
     <color name="aurora_accent_soft">#FFBFDBFE</color>
     <color name="aurora_on_gradient">#FFFFFFFF</color>
     <color name="aurora_on_gradient_secondary">#FFDBEAFE</color>
+    <color name="wf_bg">#F3F6FC</color>
+    <color name="wf_surface2">#E8EEFA</color>
+    <color name="wf_muted">#4F5F7D</color>
+    <color name="wf_line">#D9E2F3</color>
+    <color name="wf_on_primary">#FFFFFF</color>
+    <color name="wf_hero">#0B1E3F</color>
 </resources>

@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp" android:paddingHorizontal="16dp" android:paddingTop="12dp" android:background="@drawable/wf_card" android:layout_marginBottom="2dp" android:orientation="vertical">
+    <include layout="@layout/image_frame"/>
+    <TextView android:id="@android:id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/color_text" android:fontFamily="@font/inter_medium" android:textSize="15sp"/>
+    <TextView android:id="@android:id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/wf_muted" android:textSize="13sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:gravity="center_vertical">
+        <SeekBar android:id="@+id/seekbar" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:background="@null" android:progressTint="@color/color_primary" android:thumbTint="@color/color_primary"/>
+        <TextView android:id="@+id/seekbar_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="40dp" android:gravity="end" android:textColor="@color/color_primary" android:fontFamily="@font/inter_medium"/>
+    </LinearLayout>
+    <LinearLayout android:id="@android:id/widget_frame" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>

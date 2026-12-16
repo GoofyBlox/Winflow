@@ -11,6 +11,37 @@
         <SeekBarPreference android:key="window_opacity" android:title="@string/opacity_title"
             app:min="50" android:max="100" app:defaultValue="100" app:showSeekBarValue="true" app:iconSpaceReserved="false" />
     </PreferenceCategory>
+    <PreferenceCategory android:title="@string/window_behavior" app:iconSpaceReserved="false">
+        <!-- WinFlow: window behavior -->
+        <SwitchPreference
+            android:key="snap_to_edge"
+            android:title="@string/snap_to_edge_title"
+            android:summary="@string/snap_to_edge_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false"/>
+
+        <SwitchPreference
+            android:key="double_tap_close"
+            android:title="@string/double_tap_close_title"
+            android:summary="@string/double_tap_close_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false"/>
+
+        <SwitchPreference
+            android:key="window_haptic"
+            android:title="@string/window_haptic_title"
+            android:summary="@string/window_haptic_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false"/>
+
+        <SwitchPreference
+            android:key="secure_window"
+            android:title="@string/secure_window_title"
+            android:summary="@string/secure_window_summary"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false"/>
+
+    </PreferenceCategory>
     <PreferenceCategory android:title="@string/grip_title" app:iconSpaceReserved="false">
         <SeekBarPreference android:key="grip_idle" android:title="@string/grip_idle"
             app:min="1" android:max="10" app:defaultValue="3" app:showSeekBarValue="true" app:iconSpaceReserved="false" />
@@ -138,34 +169,6 @@
             android:max="10"
             app:showSeekBarValue="true"/>
 
-        <!-- WinFlow: window behavior -->
-        <SwitchPreference
-            android:key="snap_to_edge"
-            android:title="@string/snap_to_edge_title"
-            android:summary="@string/snap_to_edge_summary"
-            android:defaultValue="true"
-            app:iconSpaceReserved="false"/>
-
-        <SwitchPreference
-            android:key="double_tap_close"
-            android:title="@string/double_tap_close_title"
-            android:summary="@string/double_tap_close_summary"
-            android:defaultValue="true"
-            app:iconSpaceReserved="false"/>
-
-        <SwitchPreference
-            android:key="window_haptic"
-            android:title="@string/window_haptic_title"
-            android:summary="@string/window_haptic_summary"
-            android:defaultValue="true"
-            app:iconSpaceReserved="false"/>
-
-        <SwitchPreference
-            android:key="secure_window"
-            android:title="@string/secure_window_title"
-            android:summary="@string/secure_window_summary"
-            android:defaultValue="false"
-            app:iconSpaceReserved="false"/>
 
     </PreferenceCategory>
     <PreferenceCategory

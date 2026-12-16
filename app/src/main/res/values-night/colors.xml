@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
-    <color name="color_surface">#FF0F1218</color>
-    <color name="color_text">#FFEDF2FA</color>
+    <color name="color_surface">#0F1B33</color>
+    <color name="color_text">#EAF1FF</color>
     <color name="white">#FFFFFFFF</color>
     <color name="aurora_accent_soft">#FF13324F</color>
     <color name="warn_color">#FFD97706</color>
     <color name="success_color">#FF10B981</color>
+    <color name="wf_bg">#070F1F</color>
+    <color name="wf_surface2">#172846</color>
+    <color name="wf_muted">#9DB0D3</color>
+    <color name="wf_line">#213559</color>
+    <color name="color_primary">#5B9BFF</color>
+    <color name="wf_on_primary">#04112B</color>
+    <color name="wf_hero">#1B3F86</color>
 </resources>

@@ -187,4 +187,9 @@
     <string name="grip_speed">Resize sensitivity (%)</string>
     <string name="grip_fade">Fade between opacity levels</string>
     <string name="grip_haptic">Vibrate when grabbed</string>
+    <string name="window_behavior">Window behavior · NEW</string>
+    <string name="home_open_app">Open an app</string>
+    <string name="home_recent">Recent apps</string>
+    <string name="home_hero_title">Your floating workspace</string>
+    <string name="home_hero_subtitle">Open apps in floating windows</string>
 </resources>
