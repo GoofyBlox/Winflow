@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (dark). -->
+    <style name="Base.Theme.WinFlow" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/google_blue_300</item>
+        <item name="colorPrimaryVariant">?colorPrimary</item>
+        <item name="colorSecondary">?colorPrimary</item>
+        <item name="colorSecondaryVariant">?colorSecondary</item>
+        <item name="colorOnSecondary">?colorOnPrimary</item>
+
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="android:colorBackground">?colorSurface</item>
+
+        <item name="colorPrimaryDark">?colorSurface</item>
+        <item name="android:windowLightStatusBar">?isLightTheme</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimaryContainer">#FF312A5E</item>
+        <item name="colorOnPrimaryContainer">#FFE6E3FF</item>
+    </style>
+</resources>

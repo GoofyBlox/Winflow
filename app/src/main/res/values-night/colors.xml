@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="color_surface">#FF0F1218</color>
+    <color name="color_text">#FFEDF2FA</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="aurora_accent_soft">#FF13324F</color>
+    <color name="warn_color">#FFD97706</color>
+    <color name="success_color">#FF10B981</color>
+</resources>

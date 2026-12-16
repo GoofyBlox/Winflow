@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== WinFlow palette: simple, modern, airy ===== -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#FF9AA0AC</color>
+
+    <!-- Brand: electric blue -->
+    <color name="google_blue_600">#FF2563EB</color>
+    <color name="google_blue_300">#FF93B5F8</color>
+    <color name="google_grey_900">#FF0F1218</color>
+
+    <color name="color_primary_light">@color/google_blue_600</color>
+    <color name="color_primary_dark">@color/google_blue_300</color>
+    <color name="color_primary">@color/color_primary_light</color>
+
+    <color name="color_surface">#FFF6F8FC</color>
+    <color name="color_text">#FF0F1218</color>
+
+    <color name="warn_color">#FFC2410C</color>
+    <color name="success_color">#FF059669</color>
+
+    <!-- Flow accents -->
+    <color name="aurora_deep">#FF0B1E3F</color>
+    <color name="aurora_primary">#FF2563EB</color>
+    <color name="aurora_violet">#FF0EA5E9</color>
+    <color name="aurora_accent">#FF22D3EE</color>
+    <color name="aurora_accent_soft">#FFBFDBFE</color>
+    <color name="aurora_on_gradient">#FFFFFFFF</color>
+    <color name="aurora_on_gradient_secondary">#FFDBEAFE</color>
+</resources>
